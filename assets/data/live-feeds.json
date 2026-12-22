@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:59:02.451194+00:00",
+  "generatedAt": "2026-12-22T12:52:30.847669+00:00",
   "ticker": [
     {
       "title": "Выступления",
@@ -27,9 +27,9 @@
       "source": "Pedsovet.org"
     },
     {
-      "title": "В Самаре впервые прошел региональный трек конференции \"Больше чем обучение\" - Волга Ньюс - Волга Ньюс",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yeUdPNjRKTlpJcFMxN1plZTlrNnNNa0VWaEx6T1JWV1BkenlfTEtxcmhoQmhhQ0I0Vl9ySnZXeG5peWRSQUE4aEZZdDJMRFk?oc=5",
-      "source": "Волга Ньюс"
+      "title": "Межрегиональный фестиваль практической психологии \"Лаборатория души\" - Психологическая газета",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ndXNhWU8tRU96WWx6RWtOV1ZTQ3NBSVRmMjA4dzFvOXdleHZVcmdwMnJTemx3UVpaVjA5X3JDTG14MERIbXoxM0pqWlA?oc=5",
+      "source": "Психологическая газета"
     },
     {
       "title": "The Role of Attachment Styles and Spiritual Intelligence in Predicting Women’s Emotional Divorce",
@@ -42,19 +42,14 @@
       "source": "Journal of Client-Centered Nursing Care"
     },
     {
-      "title": "Казнь психологии: в новых УГСН не будет психологических наук - Психологическая газета",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5aeU9ZdmlNRVlvNlh5SjhmRE0tS2FCRVZ6ZkJJVGtIQnFyMVJER3JpbE5uWnlHZGRqWThsR2o0WQ?oc=5",
+      "title": "Эра небиологического сознания. Новые вызовы психологии - Психологическая газета",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1pSFk4dmhvMEtlR1BWdlpaWG5KS3JHeFZqSnZ0R0ZXR04yRnExNmJyVTlFejRHcHhWa1VXQ1c3dw?oc=5",
       "source": "Психологическая газета"
     },
     {
-      "title": "«Психология помогла понять, что каждый человек индивидуален» - Томский государственный университет",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0E0cUN2OXVjX2dWOHFxUG43cUt2eHZPRkR3NkpFT29xVGdqWjVhMW5YUi12WmJIc0FEU2J3eHlVUXdzQW00TUxHX2dkSElueE15QVc0a0Q2YXBBUGRrV3ZGd3FJNnpGSmFESmpweGRkclpmUV9qTGhfN19HbFBGbVk3Zmtpbkcwa0s4Zzd5Wkk0Zw?oc=5",
-      "source": "Томский государственный университет"
-    },
-    {
-      "title": "Мошенничество в 2027 году: новые схемы с использованием ИИ - Men Today",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOV2lQU0ZPeTV3ZGVLNTUyN2lEMXNVTlBiS3hjT3plRVc1RHJrd1BqNFU5NkluWFR0YTBWRjVJVGlORFB2OFFTNkRfQ1VQeDBUd0pYSzFjeHVLTy1PcTdYV2hweS1Kc1VqdHB5ZVVzM0NKT0M4UG9lQzh6Nk1zYVl5RnIxV1BPNlkwTkNXU082d3BqOThNdnRwMmRuTkYxcjRiMjg3am1MMTQzZEJZU1NzaTBielo2OU9rTng4UC1BV0lsR3d5c2pHbzA4ZVNMU2I5TWdPdzJSTkFoOTZRZ3ZSNmhhZzdrSGRoZW1WdGQ5M0FMcXJQQlFQc1dR?oc=5",
-      "source": "Men Today"
+      "title": "ТОП-6 онлайн-курсов психолога с дипломом 2026 - Sostav.ru",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mem5kTXZJNHBOZXA1WlpncUFfVUJ0cmNTY0F6RU5xM2ZqTmtpU2llWnpBTV9LVFRZdC1XelY5R0YzYUVFQUtaM3NvamlhUVZfcXhj?oc=5",
+      "source": "Sostav.ru"
     },
     {
       "title": "Студенты ДГТУ вместе со Sber AI внедряют ИИ-технологии в судейство спортивных соревнований - Донской государственный технический университет",
@@ -62,37 +57,28 @@
       "source": "Донской государственный технический университет"
     },
     {
+      "title": "От фундаментальной математики до искусственного интеллекта: вклад филиала МГУ в Ташкенте в технологическое развитие Узбекистана - Uza.uz",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQXNwUDZrSU9UZHRnX29DU0RrWGlJZENyYlRyVnRvX21vdzdFVTFVMjV1OWdhQURmMjdJTnZwdExfakcxb3lNOWU5RVQ2VGxXUHdQNkhuSFRKeEpZMEpJTFlMTmI3RGNVWTJhUDA4RU1pTlFFRW5CUFFMZ0RzUHREOTg0WXdRNm1GLU55aFZUVG9uZmxMUFpWOWZHd2dUa0RtbWNUWExhd2N6Q0pDMjVvbnpDTnVoV3B4c3BGQXp2ODl3d1h2cWstVTNxaWo2UmE2aXVfZWM5N3RnTFJ2bGFfcktsdnBwMGlqMkwweV9rWQ?oc=5",
+      "source": "Uza.uz"
+    },
+    {
       "title": "Три сценария будущего: в какие вузы предстоит поступать сегодняшним первоклассникам - Forbes.ru",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZGl0RmJmRm9TOUVXb0FMajJIN3RheFVLNTc3T1NtRDRCTWNsNGpFcW9ZLTdQUzBwQThtc21BSWpBNXFfWGJ1aEl6SnJoVUplRTlJUm1YTHlMZHNfOUZJS2ZBajlURTJQTHdyNEFUd1BLbHhhRkljZnVuczYyeE0xcHVOakJ2a0x5QWo4anAyLVdaZjhQaUpLaUpBUmhNMW9mUUY3TlgzTGV3eTBLZGNLWjR1MjR6MFBNVkdOUQ?oc=5",
       "source": "Forbes.ru"
     },
     {
-      "title": "РГПУ имени Герцена меняет систему подготовки учителей: вместо бакалавриата — два новых уровня - Мел",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmItYmpZaTRRSUtQWUE1MGUtSjJGR0lkVEh1eUFyQ1FEcEZMREZoY19pTDBqdDdDbzhhVlpIX2FwS2I2Sjh0amZNRmExZWpMM2VGdmx3TGIxd2tfY21zSWN6Qm85OUdnU2xRNVpNZERaWjZjZHdyVGY4THdNQ1Q0aldaOWNNZG5zbmxRWWdHS0F0NU0yM2l1enN1dEZXdzgxUmMtMmpSWkRIVFRsZlNQWXhVVllvWWV0M1A2N0xtSFphTnE4SHYtRk5LT1_SAcwBQVVfeXFMTkZiLWJqWWk0UUlLUFlBNTBlLUoyRkdJZFRIdXlBckNRRHBGTERGaGNfaUwwanQ3Q284YVZaSF9hcEtiNko4dGpmTUZhMWVqTDNlRnZsd0xiMXdrX2Ntc0ljekJvOTlHZ1NsUTVaTWREWlo2Y2R3clRmOEx3TUNUNGpXWjljTWRuc25sUVlnR0tBdDVNMjNpdXpzdXRGV3c4MVJjLTJqUlpESFRUbGZTUFl4VVZZb1lldDNQNjdMbUhaYU5xOEh2LUZOS09f?oc=5",
-      "source": "Мел"
+      "title": "Уроки чеченского и приглашения в гости: вузы Чечни помогают освоиться иностранным студентам - ИА Чечня Сегодня",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJSXc5SlVJRUw0cm9NZlVvM2lWMnlQNW5ERE01XzByQmJELW92N1d0UDU1RUNoSVhQNWRMM1Y1bHl6cnZTRDVpN3pOSUJXZw?oc=5",
+      "source": "ИА Чечня Сегодня"
     }
   ],
   "psychologyTrends": [
     {
-      "title": "Казнь психологии: в новых УГСН не будет психологических наук - Психологическая газета",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5aeU9ZdmlNRVlvNlh5SjhmRE0tS2FCRVZ6ZkJJVGtIQnFyMVJER3JpbE5uWnlHZGRqWThsR2o0WQ?oc=5",
+      "title": "Эра небиологического сознания. Новые вызовы психологии - Психологическая газета",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1pSFk4dmhvMEtlR1BWdlpaWG5KS3JHeFZqSnZ0R0ZXR04yRnExNmJyVTlFejRHcHhWa1VXQ1c3dw?oc=5",
       "source": "Психологическая газета",
-      "published": "Fri, 17 Jul 2026 07:00:00 GMT",
-      "summary": "Казнь психологии: в новых УГСН не будет психологических наук Психологическая газета"
-    },
-    {
-      "title": "«Психология помогла понять, что каждый человек индивидуален» - Томский государственный университет",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0E0cUN2OXVjX2dWOHFxUG43cUt2eHZPRkR3NkpFT29xVGdqWjVhMW5YUi12WmJIc0FEU2J3eHlVUXdzQW00TUxHX2dkSElueE15QVc0a0Q2YXBBUGRrV3ZGd3FJNnpGSmFESmpweGRkclpmUV9qTGhfN19HbFBGbVk3Zmtpbkcwa0s4Zzd5Wkk0Zw?oc=5",
-      "source": "Томский государственный университет",
-      "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-      "summary": "«Психология помогла понять, что каждый человек индивидуален» Томский государственный университет"
-    },
-    {
-      "title": "Высшая медико-биологическая школа и НОЦ «Психология» приглашают на курсы профессиональной переподготовки «Основы психологии» - ЮУрГУ",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUlLVU9KY2JaTk1ZMGJiYVpfNEVKcmF1bHBHS3UwbXZiTUxsb0h1YmNWdGV5bGhiTngzb29IV0RLYzI0VExfZUZtQWpOQ04tLUFDZUhueTBwU1VkazJzLVNHZFN1Y2hSZ29CVXJJTWtsNEcxc1pPNUNvcnRheUF3SXpjR2ROWlZRNHNBMjY4c0t0U3YyQm5talR5SnkySnpYNE81Z0VJMlpBVl9sZjRWSWg2WUJRZm9k?oc=5",
-      "source": "ЮУрГУ",
-      "published": "Mon, 24 Aug 2026 07:00:00 GMT",
-      "summary": "Высшая медико-биологическая школа и НОЦ «Психология» приглашают на курсы профессиональной переподготовки «Основы психологии» ЮУрГУ"
+      "published": "Sun, 20 Dec 2026 21:56:57 GMT",
+      "summary": "Эра небиологического сознания. Новые вызовы психологии Психологическая газета"
     },
     {
       "title": "ТОП-6 онлайн-курсов психолога с дипломом 2026 - Sostav.ru",
@@ -102,6 +88,13 @@
       "summary": "ТОП-6 онлайн-курсов психолога с дипломом 2026 Sostav.ru"
     },
     {
+      "title": "«Психология помогла понять, что каждый человек индивидуален» - Томский государственный университет",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0E0cUN2OXVjX2dWOHFxUG43cUt2eHZPRkR3NkpFT29xVGdqWjVhMW5YUi12WmJIc0FEU2J3eHlVUXdzQW00TUxHX2dkSElueE15QVc0a0Q2YXBBUGRrV3ZGd3FJNnpGSmFESmpweGRkclpmUV9qTGhfN19HbFBGbVk3Zmtpbkcwa0s4Zzd5Wkk0Zw?oc=5",
+      "source": "Томский государственный университет",
+      "published": "Fri, 18 Sep 2026 07:00:00 GMT",
+      "summary": "«Психология помогла понять, что каждый человек индивидуален» Томский государственный университет"
+    },
+    {
       "title": "Психология и конфликтология в практике современного юриста - HSE Daily",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1RtZ2FrTDVLTmYyOUxPMGkxLVd5TElVdUh1bE9jZDdsMm9XalN3S2FYdGt5UlFyZDgxUWtuN1g4VUZrR0dTdTdtdUhvV2lnRUtQXzNHWDBGN25ZYXlMdWtZN1FJdkljRnJ4eVNTcEE2U3FyYjREdzlmZGw0LTZTZW9rX2l5bEVablNzVmtPY1M?oc=5",
       "source": "HSE Daily",
@@ -109,11 +102,18 @@
       "summary": "Психология и конфликтология в практике современного юриста HSE Daily"
     },
     {
-      "title": "«Активные граждане» выберут темы бесплатных лекций на электросудах / Новости города / Сайт Москвы - mos.ru",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ibzJPekZZYkVKdmVvc3c5NUtiV3M2OGdndE9VbnhBdzJnX2hoSHFIdEpWMHp3UVNhUzZQb2d0MGFrZHlLM2gxVEs5MHlrcml0?oc=5",
-      "source": "mos.ru",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "summary": "«Активные граждане» выберут темы бесплатных лекций на электросудах / Новости города / Сайт Москвы mos.ru"
+      "title": "В системе образования усилят психологическую службу. Создаётся НИИ психологии - Газета.uz",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Q1IyeS1sMXR5N2tCX2U3NHp6VHNiX0wtVmhiY0ZfRW1QbnNkbFNFN0E1eF8zbVBYX0FULVRaSlJVNy1DQU5YZWZiU2xRNmpsZERhSExrYmNWZ00?oc=5",
+      "source": "Газета.uz",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "summary": "В системе образования усилят психологическую службу. Создаётся НИИ психологии Газета.uz"
+    },
+    {
+      "title": "Почему я вынуждена покинуть факультет психологии МГУ, который всегда был мне домом? - Психологическая газета",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9mWWMxVDBTTV94OXRvVFk2LWZQQTlJeVdWRzdndl91aXhVTjY0NWR3ZHB1NjJnVFhrSWJrWFZfNA?oc=5",
+      "source": "Психологическая газета",
+      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "summary": "Почему я вынуждена покинуть факультет психологии МГУ, который всегда был мне домом? Психологическая газета"
     }
   ],
   "educationPolicy": [
@@ -125,39 +125,39 @@
       "summary": "Три сценария будущего: в какие вузы предстоит поступать сегодняшним первоклассникам Forbes.ru"
     },
     {
-      "title": "РГПУ имени Герцена меняет систему подготовки учителей: вместо бакалавриата — два новых уровня - Мел",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmItYmpZaTRRSUtQWUE1MGUtSjJGR0lkVEh1eUFyQ1FEcEZMREZoY19pTDBqdDdDbzhhVlpIX2FwS2I2Sjh0amZNRmExZWpMM2VGdmx3TGIxd2tfY21zSWN6Qm85OUdnU2xRNVpNZERaWjZjZHdyVGY4THdNQ1Q0aldaOWNNZG5zbmxRWWdHS0F0NU0yM2l1enN1dEZXdzgxUmMtMmpSWkRIVFRsZlNQWXhVVllvWWV0M1A2N0xtSFphTnE4SHYtRk5LT1_SAcwBQVVfeXFMTkZiLWJqWWk0UUlLUFlBNTBlLUoyRkdJZFRIdXlBckNRRHBGTERGaGNfaUwwanQ3Q284YVZaSF9hcEtiNko4dGpmTUZhMWVqTDNlRnZsd0xiMXdrX2Ntc0ljekJvOTlHZ1NsUTVaTWREWlo2Y2R3clRmOEx3TUNUNGpXWjljTWRuc25sUVlnR0tBdDVNMjNpdXpzdXRGV3c4MVJjLTJqUlpESFRUbGZTUFl4VVZZb1lldDNQNjdMbUhaYU5xOEh2LUZOS09f?oc=5",
-      "source": "Мел",
-      "published": "Fri, 18 Dec 2026 12:59:12 GMT",
-      "summary": "РГПУ имени Герцена меняет систему подготовки учителей: вместо бакалавриата — два новых уровня Мел"
+      "title": "Уроки чеченского и приглашения в гости: вузы Чечни помогают освоиться иностранным студентам - ИА Чечня Сегодня",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJSXc5SlVJRUw0cm9NZlVvM2lWMnlQNW5ERE01XzByQmJELW92N1d0UDU1RUNoSVhQNWRMM1Y1bHl6cnZTRDVpN3pOSUJXZw?oc=5",
+      "source": "ИА Чечня Сегодня",
+      "published": "Tue, 22 Dec 2026 10:28:00 GMT",
+      "summary": "Уроки чеченского и приглашения в гости: вузы Чечни помогают освоиться иностранным студентам ИА Чечня Сегодня"
     },
     {
-      "title": "Студенты и вузы Красноярского края победили в проекте «Твой Ход» - Национальные проекты России",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlh3YjFBQjBoeXNZQkUtUWNnTnF2SjNtZldoNDlVV2p6U0EwLWdndzMwX2ZIQjA4LWZ6YWVISjAyMTd1Rzh2YlUtOHh0OFQ2RDBlTzBzdklXeER3dDF0X0htZlNRZjBNOE9JSkFIWTAyMHlVUE9UMUlUTTNtU1VMd2lUenR3RHBNYmU1OGJLeUpQY1Y5NGo4MVlCZ1NjQzl5dmVmc3g0YmtrWExBWGwwQ2FYcjNRX3lU?oc=5",
-      "source": "Национальные проекты России",
-      "published": "Sat, 19 Dec 2026 16:34:00 GMT",
-      "summary": "Студенты и вузы Красноярского края победили в проекте «Твой Ход» Национальные проекты России"
+      "title": "Подводим итоги: чем запомнился год в образовании Бурятии - Infpol.ru",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1JNODVFV3hpWTFIbE1fd1JZaGZqSXJCYkN3blZiMm1JM2NKMGhBMS1sSzlPbmpzZFNNMXR6UEVPRExack5UaE90ZE5nUzBFaWJWQTh6T3BvRThyOXVpVWdmRjJXQWFEX0xoS1JhRkhldW54X2JiemxIXzdjWFB4bmRpLUpULVNaZm9NMjZVb2c3UQ?oc=5",
+      "source": "Infpol.ru",
+      "published": "Tue, 22 Dec 2026 06:10:23 GMT",
+      "summary": "Подводим итоги: чем запомнился год в образовании Бурятии Infpol.ru"
     },
     {
-      "title": "ФГБОУ ВО Костромская ГСХА - Информация о результатах приема по каждому направлению подготовки (специальности) высшего и среднего профессионального образования по различным условиям поступления в 2026 году - Костромская государственная сельскохозяйственная академия",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOeFd2a2VONFFGUnlYck1jeFBiWnh1ZXllbllWdkRXUnNhMjkwZHU4emhOZGdLcGgzcVZQVUZ1QzdXVDdRb2xtSjQ5bXU1NTd0aDJOM09QTUVxa3E1SWNfSlBUY2tFYXBBWERxdDJ0V29qRzBsSjh4cXQ3WDhaa3J1eEI0VVFaSkJKdVhmOG1iSGpKUVN3NDhONVVvclVmc1kzSHlMTlB4WGxuTGhyQXYzdUpqUmRjVjI0YlVrNVgwUzFlSGFIcDlTeXUzUGhMb18xQjFPcUh2RDhVVXhNcUxvUlo3VGk0QVk2YXliME9LYlpjbHptVjFIZG1uUC1PLWIxMUhPU3ljRldacGNPVXU1bEdGYkxXLW9ON2VkcGd1NDJWQkRGLTJrNzNBLXR1Mk83bTZYQ1QxeTYyTWVKUEhoNTRvR2RZYXpsMng3WQ?oc=5",
-      "source": "Костромская государственная сельскохозяйственная академия",
-      "published": "Wed, 16 Dec 2026 09:52:55 GMT",
-      "summary": "ФГБОУ ВО Костромская ГСХА - Информация о результатах приема по каждому направлению подготовки (специальности) высшего и среднего профессионального образования по различным условиям поступления в 2026 году Костромская государственная сельскохозяйственная академия"
+      "title": "Студенческая амнистия в Турции вернула почти 500 тысяч человек к обучению в вузах - MK-Turkey.ru",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3Jtd29LbHhUaUFocDllRy1OTGNHRVk0MHdfMXlnc2oteE9rX3RXMGJhV084MG9GU2NBWHBEeWh3UGxqQlNUMlJFZzNnME0zSnNNWkFSbGMtTFV3b2N3dEhxVGEyS3NpSXpZbTdlMmhSZWx4anJpYzZzNVB5WWItSTVBMEctLXVvcVRzX1pGMFgtWFk3Yl9EY3k1REI3Q0EzMUFuVnRzaXltUWNGWEtUdFBjQnJLX1Q1cDl0MFJBX081NUd2U2ZXNTdB?oc=5",
+      "source": "MK-Turkey.ru",
+      "published": "Tue, 22 Dec 2026 12:07:00 GMT",
+      "summary": "Студенческая амнистия в Турции вернула почти 500 тысяч человек к обучению в вузах MK-Turkey.ru"
     },
     {
-      "title": "Минус 84% иностранных студентов. Как МОН обновит систему дистанционного обучения и экзамены, чтобы повысить доверие к украинским дипломам - NV Бизнес",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdmNaSkxQRjFKUzJKTkhCUXBEZU42MGdtNTk2SG52UkI0MjM0M0NUSjI4ai1LMTJTTHRybGdQMHJ0U1cySVFDQVpaRHUwRzAwaUU5ZV9ETjdCdEVUVkNVNzYxd1luNmVqZGF2d2ZFTWFDbS1xYVR1Y0lnUThqdG9TTVY1MklSX0RwS19TdDdmZHV3NVp4aXE3Vk1WNTd6NE5pMUNQUWZodURGRlpMenF3YXB6Rm1PS015ZEpoRVVLd0F5V29NU1cxMzJvNW9yLWpUclJZYUZObW1QWFNWUEVvejhR0gHaAUFVX3lxTFBBSENwUWtQQTZUYzR0RFBETWg2V2thVk43ZWNpTm8tM2pfcG5XcmlUemJaVWROMUVUb1A2RHpWUEZoYXFDSEdoc1RLQWFzQWJhQlJtc0ZHOXJuNnJuYU5RUXpSRmZ3UlotVm9hNU4zc3pPdnFYejZIZGJLdjVZNnc2RTlZYUh3M0tiM1BOdXREc0QtelNFM0hkNzJSd0hYMkdVUHJvdDRTd2ExeHFXaEN1cmtZUnF2YUYxbV9tZkxrb3VQSE1mcDZoQXRLdjlkZXNGc2VGb0ZOMXpR?oc=5",
-      "source": "NV Бизнес",
-      "published": "Sun, 20 Dec 2026 05:21:00 GMT",
-      "summary": "Минус 84% иностранных студентов. Как МОН обновит систему дистанционного обучения и экзамены, чтобы повысить доверие к украинским дипломам NV Бизнес"
+      "title": "Как жителям РФ сегодня получить высшее образование, несмотря на ограничения - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0NpTkpqYjRHTlphbzBhSy1wVlNqdWZBdHFzMEJWSEhudDJHelB5REJEUFdaQVlnR0VMaHU3YVBRLWlGQVRVZ0tZdzhuTnRTekFJZDI0RXRwckNQMXkxU3NENzY2c3o4UFNhOHVsZC1jakc0V0doRzFYS0NTSDFLTk1FUHlwY1BZZHhTSDNmcU40THVfeXpOZXNoajZvLXdNSmljTElRN2o5Y1duT1Z1c2Nta3FPb3JwVlg5YWprMTlrZ9IBwgFBVV95cUxPanlWdHJPQWNvYkFGd3poREQ1eVBLWGJHU3dkTzY0MWRrMmo2NmdVTndnU3M1NnJLcmtDa05Yb0RIaXFIOTNpM2dLa3RaWUw3RDd3dWd2R2VPVzJiNHd5V2UyWGY3ZkcwcjdEZWR0dEhYdU1lVmp4Z3NYNzVjbVBqRms1Q05YRVo3NGRFNFNTSkdrRFNDeWhpQi1GTXlyZkZKR1pEcDFWTVBldG52Q0ZwSFhiMmdrZTlKQjFCb3J3UDFiQQ?oc=5",
+      "source": "DW.com",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "summary": "Как жителям РФ сегодня получить высшее образование, несмотря на ограничения DW.com"
     },
     {
-      "title": "Проректор НИЯУ МИФИ Андрей Кузнецов выступил на аналитической сессии «Поколение ИИ: как алгоритмы меняют студента и университет» форума «Будущее высшего образования» - Атомная энергия 2.0",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IRXVTNkRtaXlMS1d4eWNpdzFSNjNxYm9QV21WY0E2cVBCM1VBQmpWTGozVTRkc1FUSzFSYjA4eUg4b2V5dHg1YTZKTGpWSTN2TnFQbUNUdnZHOUR5UmZ2dQ?oc=5",
-      "source": "Атомная энергия 2.0",
-      "published": "Thu, 17 Dec 2026 10:08:49 GMT",
-      "summary": "Проректор НИЯУ МИФИ Андрей Кузнецов выступил на аналитической сессии «Поколение ИИ: как алгоритмы меняют студента и университет» форума «Будущее высшего образования» Атомная энергия 2.0"
+      "title": "Минобрнауки назвало четыре обязательных предмета для студентов вузов - Первое сентября",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaVzJUVk1mTEF0V2xaTC1IYzl2UWRrNE9JZkFiWVVpSnJfM0wxcWdPVk1tX2dnSS1WZDNweGFOUWJ5ZmU3MmJvamh5WVFfalU?oc=5",
+      "source": "Первое сентября",
+      "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "summary": "Минобрнауки назвало четыре обязательных предмета для студентов вузов Первое сентября"
     }
   ],
   "conferenceUpdates": [
@@ -167,13 +167,6 @@
       "source": "Pedsovet.org",
       "published": "Tue, 20 Oct 2026 07:00:00 GMT",
       "summary": "От нейросетей до госсервисов: в Туле выработали новые подходы к дистанционному образованию Pedsovet.org"
-    },
-    {
-      "title": "В Самаре впервые прошел региональный трек конференции \"Больше чем обучение\" - Волга Ньюс - Волга Ньюс",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yeUdPNjRKTlpJcFMxN1plZTlrNnNNa0VWaEx6T1JWV1BkenlfTEtxcmhoQmhhQ0I0Vl9ySnZXeG5peWRSQUE4aEZZdDJMRFk?oc=5",
-      "source": "Волга Ньюс",
-      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "summary": "В Самаре впервые прошел региональный трек конференции \"Больше чем обучение\" - Волга Ньюс Волга Ньюс"
     },
     {
       "title": "Межрегиональный фестиваль практической психологии \"Лаборатория души\" - Психологическая газета",
@@ -202,16 +195,16 @@
       "source": "Психологическая газета",
       "published": "Tue, 11 Jun 2024 07:00:00 GMT",
       "summary": "18-й Саммит психологов: опыт коллег в условиях кризиса Психологическая газета"
+    },
+    {
+      "title": "Технологии виртуальной реальности: методологические аспекты, достижения и перспективы - Психологическая газета",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBTeDJDV2hqbFpMcTZQLWhCUjdtSmMtb19lQjJ4TDdUWlVPQk9RUmFHYkdIeUwyNU1VbFU3MmV3?oc=5",
+      "source": "Психологическая газета",
+      "published": "Mon, 30 Aug 2021 00:39:53 GMT",
+      "summary": "Технологии виртуальной реальности: методологические аспекты, достижения и перспективы Психологическая газета"
     }
   ],
   "sportAiUpdates": [
-    {
-      "title": "Мошенничество в 2027 году: новые схемы с использованием ИИ - Men Today",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOV2lQU0ZPeTV3ZGVLNTUyN2lEMXNVTlBiS3hjT3plRVc1RHJrd1BqNFU5NkluWFR0YTBWRjVJVGlORFB2OFFTNkRfQ1VQeDBUd0pYSzFjeHVLTy1PcTdYV2hweS1Kc1VqdHB5ZVVzM0NKT0M4UG9lQzh6Nk1zYVl5RnIxV1BPNlkwTkNXU082d3BqOThNdnRwMmRuTkYxcjRiMjg3am1MMTQzZEJZU1NzaTBielo2OU9rTng4UC1BV0lsR3d5c2pHbzA4ZVNMU2I5TWdPdzJSTkFoOTZRZ3ZSNmhhZzdrSGRoZW1WdGQ5M0FMcXJQQlFQc1dR?oc=5",
-      "source": "Men Today",
-      "published": "Tue, 15 Dec 2026 10:41:00 GMT",
-      "summary": "Мошенничество в 2027 году: новые схемы с использованием ИИ Men Today"
-    },
     {
       "title": "Студенты ДГТУ вместе со Sber AI внедряют ИИ-технологии в судейство спортивных соревнований - Донской государственный технический университет",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHFtODMtbGFlWG1hLVZXUFpwRDNjQWNkblVxQktHSWVLMWhIVnhkOXgzMVhRek1oSU5nVW9RSHpWdV9ZMnhTdjhOMldRUDI4SzBTQ3VXRFNrSXYxcG5GLVRNblpOcl9qa2FmbXd5VWY1Yl9iN1pERmZ3OXNya0xKTW5LV2hVd3M5TUxUdUdnRkNiUUVHWllQTU83ZTNaNXAtRUN5OC1zQ2h3TC1iY0ZLVTVOa3BxdEE4eFo1NFV5VQ?oc=5",
@@ -220,11 +213,18 @@
       "summary": "Студенты ДГТУ вместе со Sber AI внедряют ИИ-технологии в судейство спортивных соревнований Донской государственный технический университет"
     },
     {
-      "title": "Разработайте набор принципов ответственного использования ИИ. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sT0t6c2pCNnZ3bU5QX3ZZNTVuRWlibW1zUTljU2NnRk96Wk5PSjlzWGRfS21iYmtMUnBBWVl2elhBZ0VxNFpFdXRRZHhLdUJCaXpJMHdWX0M5bzMyYTUwdW5ocnVjXzRTM3pSTmZDcW1ZeXgxME9YZWFYZW8yOFk?oc=5",
-      "source": "Vietnam.vn",
-      "published": "Tue, 15 Dec 2026 11:22:21 GMT",
-      "summary": "Разработайте набор принципов ответственного использования ИИ. Vietnam.vn"
+      "title": "От фундаментальной математики до искусственного интеллекта: вклад филиала МГУ в Ташкенте в технологическое развитие Узбекистана - Uza.uz",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQXNwUDZrSU9UZHRnX29DU0RrWGlJZENyYlRyVnRvX21vdzdFVTFVMjV1OWdhQURmMjdJTnZwdExfakcxb3lNOWU5RVQ2VGxXUHdQNkhuSFRKeEpZMEpJTFlMTmI3RGNVWTJhUDA4RU1pTlFFRW5CUFFMZ0RzUHREOTg0WXdRNm1GLU55aFZUVG9uZmxMUFpWOWZHd2dUa0RtbWNUWExhd2N6Q0pDMjVvbnpDTnVoV3B4c3BGQXp2ODl3d1h2cWstVTNxaWo2UmE2aXVfZWM5N3RnTFJ2bGFfcktsdnBwMGlqMkwweV9rWQ?oc=5",
+      "source": "Uza.uz",
+      "published": "Mon, 21 Dec 2026 08:11:41 GMT",
+      "summary": "От фундаментальной математики до искусственного интеллекта: вклад филиала МГУ в Ташкенте в технологическое развитие Узбекистана Uza.uz"
+    },
+    {
+      "title": "Сбер вернул оплату на Apple Watch и представил ИИ-переводчик с русского жестового языка - Men Today",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc3YzT0p0WXNtZjNINHR0Sl9KRUlrazBRdUZmM0Q1Smtzb3BvZ2czcnRfSjJvRDBHZ2RGcWo0eVUzUHFtYUU5Y1ZFSkowV2prMl83c3NTYWcydUl6cmVUTG5BUDY2dDUzM0E5M0ZyVUMzbHJPS3g5eG1iZV9aTnI4Y1RiODFfR04xRldkYjRmeFQycUU4VUR5cUR2MEttRlRycjk3blQ2NFF4aXVyTnlUUmg4T0d4dUdiZFZ2c1lQdko3RVp6dHc3dEFFWG1vU19V?oc=5",
+      "source": "Men Today",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "summary": "Сбер вернул оплату на Apple Watch и представил ИИ-переводчик с русского жестового языка Men Today"
     },
     {
       "title": "Более половины россиян обращаются за психологической поддержкой к ИИ - Forbes.ru",
